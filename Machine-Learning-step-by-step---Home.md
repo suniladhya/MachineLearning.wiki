@@ -1,1 +1,2 @@
-1. Every day Learning logs
+# Every day Learning logs
+# Introduction to Python
